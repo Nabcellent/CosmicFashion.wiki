@@ -4,7 +4,7 @@
 
 ***
 
-### AUTHENTICATION
+## AUTHENTICATION
 
 The [`CosmicFashion`](https://cosmicfashion.nosterlab.com/). API<i>{`work no longer in progress😎🔥`}</i> has been built
 with three types of authentication credentials i.e:
