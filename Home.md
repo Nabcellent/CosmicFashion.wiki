@@ -13,4 +13,4 @@ Before getting started, take note of the following.
   * Username - testclient
   * Username - testsecret
     * <i>Preferably send these as part of the request header.</i>
-* Access tokens expire after 1hr.
+* Access tokens expire after 1hr - <i>Still trying to figure out how to refresh them🥲.</i>.
