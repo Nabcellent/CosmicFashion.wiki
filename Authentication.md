@@ -31,6 +31,8 @@ You<i>{`the API user🙂`}</i> should be able to authenticate using the followin
 
 #### NB - After registration take note of the api key provided.
 
+<hr>
+
 ### Login
 
 * This is only required if you need an access key.
