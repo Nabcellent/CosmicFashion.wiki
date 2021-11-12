@@ -27,7 +27,7 @@ You<i>{`the API user🙂`}</i> should be able to authenticate using the followin
     * Password *
 * Endpoint - `/auth/register`
 * Method - `POST`
-  * [Registration Example Request](https://raw.githubusercontent.com/Nabcellent/CosmicFashion/master/public/images/wiki/registration.png)
+    * [Registration Example Request](https://raw.githubusercontent.com/Nabcellent/CosmicFashion/master/public/images/wiki/registration.png/)
 
 #### NB - After registration take note of the api key provided.
 
@@ -37,7 +37,7 @@ You<i>{`the API user🙂`}</i> should be able to authenticate using the followin
     * Grant type (For now only `password` is allowed as the value)
     * Username - Provided during registration(Use email if you did not specify a username).
     * Password
-  #### * All are required
+  ####  * All are required
 * Endpoint - `/auth/login`
 * Method - `POST`
 
