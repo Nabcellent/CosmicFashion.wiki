@@ -9,3 +9,7 @@ Welcome to the CosmicFashion wiki!
 Before getting started, take note of the following.
 
 * The API base URL - `https://cosmicfashion.nosterlab.com/api`
+* Client credentials - <i>To be used during login</i>
+  * Username - testclient
+  * Username - testsecret
+    * Preferably send these as part of the request header.
