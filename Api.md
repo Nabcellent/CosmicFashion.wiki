@@ -27,7 +27,7 @@ You<i>{`the API user🙂`}</i> should be able to authenticate using the followin
     * Password *
 * Endpoint - `/auth/register`
 * Method - `POST`
-    * [Registration Example Request](https://raw.githubusercontent.com/Nabcellent/CosmicFashion/master/public/images/wiki/registration.png/)
+    * [Registration Example Request](https://raw.githubusercontent.com/Nabcellent/CosmicFashion/master/public/images/wiki/registration.png)
 
 #### NB - After registration take note of the api key provided.
 
