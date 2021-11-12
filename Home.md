@@ -12,4 +12,5 @@ Before getting started, take note of the following.
 * Client credentials - <i>To be used during login</i>
   * Username - testclient
   * Username - testsecret
-    * Preferably send these as part of the request header.
+    * <i>Preferably send these as part of the request header.</i>
+* Access tokens expire after 1hr.
