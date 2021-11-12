@@ -1,5 +1,3 @@
-Welcome to the CosmicFashion wiki!
-
 # ⚡The CosmicFashion API.🗃
 
 [![License](https://poser.pugx.org/nabcellent/laravel-kyanda/license)](https://github.com/Nabcellent/laravel-kyanda/blob/master/LICENSE.md)
@@ -38,7 +36,15 @@ You<i>{`the API user🙂`}</i> should be able to authenticate using the followin
 
 #### NB - After registration take note of the api key provided.
 
-*************
-
 ### Login
+
+* This is only required if you need an access key.
+    * Grant type (For now only `password` is allowed as the value)
+    * Username - Provided during registration(Use email if you did not specify a username).
+    * Password
+  #### * All are required
+* Endpoint - `/auth/login`
+* Method - `POST`
+
+*************
 
